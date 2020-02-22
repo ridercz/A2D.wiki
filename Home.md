@@ -25,4 +25,5 @@ Functions and modules in this library do a decent amount of checking if the argu
 * **[Constants](Constants)** useful for 2D drawing.
 * **[Point Generators](Point-Generators)** are functions spewing a list of useful points (coordinates).
 * **[Shapes](Shapes)** which are hollow, have rounded corners and other interesting properties.
+* **[Text Modules](Text-Modules)** for multi-line and rounded text.
 * **[Functions](Functions)** for working with 2D points.
