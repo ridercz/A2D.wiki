@@ -3,7 +3,15 @@ Text modules offer some additional features over the standard `text`.
 ## multiline_text
 
 ```scad
-multiline_text(text, font, line_height = 1.2, size = 10, halign = "left", valign = "baseline", language = "en", script = "latin")
+multiline_text(
+  text, 
+  font, 
+  line_height = 1.2, 
+  size = 10, 
+  halign = "left", 
+  valign = "baseline", 
+  language = "en", 
+  script = "latin")
 ```
 
 Will display list of strings as a multiline text.
@@ -22,7 +30,16 @@ See [example](https://github.com/ridercz/A2D/blob/master/Samples/MultiLineText.s
 ## circle_text
 
 ```scad
-circle_text(radius, text, font, a1 = 0, a2 = 180, direction = "out", size = 10, valign = "baseline", language = "en", script = "latin")
+circle_text(
+  radius, 
+  text, 
+  font, 
+  a1 = 0, a2 = 180, 
+  direction = "out", 
+  size = 10, 
+  valign = "baseline", 
+  language = "en", 
+  script = "latin")
 ```
 
 Will display string on a circle curve.
