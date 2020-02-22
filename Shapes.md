@@ -21,7 +21,9 @@ These are used to generate a shape without sharp vertices, they are replaced wit
 
 ### r_regpoly
 
-    r_regpoly(od, vertices, radius)
+```scad
+r_regpoly(od, vertices, radius)
+```
 
 Creates a regular polygon with given outer diameter `od`, number of `vertices` and vertex `radius`, centered on origin.
 
@@ -29,7 +31,9 @@ It's rounded-corner equivalent of `circle(d = od, $fn = vertices)`.
 
 ### r_square
 
-    r_square(size, radius, center = false)
+```scad
+r_square(size, radius, center = false)
+```
 
 Creates a rectangle with given size and corner radius, optionally centered on origin. 
 
@@ -48,13 +52,17 @@ If the `thickness` is a positive number, the wall is "added" and the size is tak
 
 ### h_circle
 
-    h_circle(d, thickness)
+```scad
+h_circle(d, thickness)
+```
 
 Hollow circle (ring) with given diameter `d` and a wall `thickness`. Use `$fn` to create hollow regular polygon.
 
 ### h_square
 
-    h_square(size, thickness, center = false)
+```scad
+h_square(size, thickness, center = false)
+```
 
 Hollow rectangle ("square" in OpenSCAD terminology) with given `size` and wall `thickness`, optionally centered on origin.
 
