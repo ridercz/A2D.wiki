@@ -2,11 +2,16 @@ Shapes extend the basic set of 2D primitives (`circle`, `square` and `polygon`) 
 
 ## Stars
 
-### star(n, od, id)
+### star
+
+    star(n, od, id)
 
 Creates a regular star of given number of points (`n`) and outer (`od`) and inner (`id`) diameters, centered on origin.
 
-### p5star(od) and p6star(od)
+### p5star and p6star
+
+    p5star(od)
+    p6star(od)
 
 Creates a perfect five- or six-pointed star of given outer diameter, centered on origin. The inner diameter is computed automatically.
 
@@ -14,13 +19,17 @@ Creates a perfect five- or six-pointed star of given outer diameter, centered on
 
 These are used to generate a shape without sharp vertices, they are replaced with a circles of given radius.
 
-### r_regpoly(od, vertices, radius)
+### r_regpoly
+
+    r_regpoly(od, vertices, radius)
 
 Creates a regular polygon with given outer diameter `od`, number of `vertices` and vertex `radius`, centered on origin.
 
 It's rounded-corner equivalent of `circle(d = od, $fn = vertices)`.
 
-### r_square(size, radius, center = false)
+### r_square
+
+    r_square(size, radius, center = false)
 
 Creates a rectangle with given size and corner radius, optionally centered on origin. 
 
@@ -37,10 +46,15 @@ These are used to generate "hollow" shapes with a walls of given thickness.
 
 If the `thickness` is a positive number, the wall is "added" and the size is taken as inner size of resulting hole. If it's a negative number, then it's "subtracted" from given size which is understood as the outer size of the resulting object.
 
-### h_circle(d, thickness)
+### h_circle
+
+    h_circle(d, thickness)
+
 Hollow circle (ring) with given diameter `d` and a wall `thickness`. Use `$fn` to create hollow regular polygon.
 
-### h_square(size, thickness, center = false)
+### h_square
+
+    h_square(size, thickness, center = false)
 
 Hollow rectangle ("square" in OpenSCAD terminology) with given `size` and wall `thickness`, optionally centered on origin.
 
