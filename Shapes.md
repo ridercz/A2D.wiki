@@ -69,3 +69,7 @@ Hollow rectangle ("square" in OpenSCAD terminology) with given `size` and wall `
 ## Both Hollow and Rounded
 
 The `rh_square` and `rh_regpoly` combine properties of the shapes presented above. There are also aliasses with `hr_` prefixes for your convenience.
+
+![](ParametricBoxWithLid)
+
+See [example](https://github.com/ridercz/A2D/blob/master/Samples/ParametricBoxWithLid.scad) how to use `r_square` and `rh_square` to create parametric box with lid.
