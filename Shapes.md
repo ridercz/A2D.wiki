@@ -70,6 +70,24 @@ Hollow rectangle ("square" in OpenSCAD terminology) with given `size` and wall `
 
 The `rh_square` and `rh_regpoly` combine properties of the shapes presented above. There are also aliasses with `hr_` prefixes for your convenience.
 
-![](ParametricBoxWithLid)
+![](ParametricBoxWithLid.png)
 
 See [example](https://github.com/ridercz/A2D/blob/master/Samples/ParametricBoxWithLid.scad) how to use `r_square` and `rh_square` to create parametric box with lid.
+
+## Other Shapes
+
+### knurled_circle
+
+```scad
+knurled_circle(d, knurl_count, knurl_size = .6)
+```
+
+Will create a circle with knurled edge.
+
+* `d` is outside diameter of the circle, including knurls
+* `knurl_count` is a number of knurls
+* `knurl_size` is knurl sizing factor, should be smaller than `1` and default value of `.6` is usually a good choice.
+
+![](KnureddKnob.png)
+
+See [example](https://github.com/ridercz/A2D/blob/master/Samples/KnurledKnob.scad) on how to use this module to build knurled knobs.
