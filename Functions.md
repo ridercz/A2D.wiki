@@ -11,7 +11,6 @@ Typical usage is to use with `assert` right after including the library:
 
 ```scad
 include <A2D.scad>; // https://github.com/ridercz/A2D
-assert(a2d_required([1, 2, 0]), "Please upgrade A2D library to version 1.2.0 or higher.");
 ```
 
 ## ins2cir and cir2ins

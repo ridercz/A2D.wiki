@@ -2,17 +2,18 @@
 
 ## Using A2D
 
-To use the library in your model, copy it alongside the SCAD file and include the following line in your code:
+To use the library in your model, copy it alongside the SCAD file and include the following lines in your code:
 
 ```scad
-include <A2D.scad>;
+include <A2D.scad>; // https://github.com/ridercz/A2D
+assert(a2d_required([1, 2, 0]), "Please upgrade A2D library to version 1.2.0 or higher.");
 ```
 
-You may also use the following construct, but it would not import the constants defined.
+Although only the `include <A2D.scad>;` part is really necessary, the code has two best practices:
 
-```scad
-use <A2D.scad>;
-```
+* **Include link to the project homepage**, because your model could not be built without the library and the link will indicate where the library is supposed to be downloaded from.
+* **Check for minimum required version**, because someone might have older version of the library, which does not support the required features. The library version can be found in comment at the beginning of the `A2D.scad` file or on the [releases](https://github.com/ridercz/A2D/releases) page.
+
 
 ## General Principles
 
