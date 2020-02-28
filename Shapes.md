@@ -88,6 +88,6 @@ Will create a circle with knurled edge.
 * `knurl_count` is a number of knurls
 * `knurl_size` is knurl sizing factor, should be smaller than `1` and default value of `.6` is usually a good choice.
 
-![](KnureddKnob.png)
+![](KnurledKnob.png)
 
 See [example](https://github.com/ridercz/A2D/blob/master/Samples/KnurledKnob.scad) on how to use this module to build knurled knobs.
