@@ -2,18 +2,21 @@ Shapes extend the basic set of 2D primitives (`circle`, `square` and `polygon`) 
 
 ## Stars
 
+![](Stars.png)
+
 ### star
 
     star(n, od, id)
 
 Creates a regular star of given number of points (`n`) and outer (`od`) and inner (`id`) diameters, centered on origin.
 
-### p5star and p6star
+### p5star, p6star, p8star <sup>1.3.0</sup>
 
     p5star(od)
     p6star(od)
+    p8star(od)
 
-Creates a perfect five- or six-pointed star of given outer diameter, centered on origin. The inner diameter is computed automatically.
+Creates a perfect five-, six- or eight-pointed star of given outer diameter, centered on origin. The inner diameter is computed automatically.
 
 ## Rounded Shapes
 
@@ -76,7 +79,7 @@ See [example](https://github.com/ridercz/A2D/blob/master/Samples/ParametricBoxWi
 
 ## Other Shapes
 
-### knurled_circle
+### knurled_circle <sup>1.2.0</sup>
 
 ```scad
 knurled_circle(d, knurl_count, knurl_size = .6)

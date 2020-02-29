@@ -1,4 +1,4 @@
-## a2d_required
+## a2d_required <sup>1.2.0</sup>
 
 ```scad
 a2d_required(minver)
