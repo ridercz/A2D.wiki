@@ -6,7 +6,7 @@ To use the library in your model, copy it alongside the SCAD file and include th
 
 ```scad
 include <A2D.scad>; // https://github.com/ridercz/A2D
-assert(a2d_required([1, 3, 0]), "Please upgrade A2D library to version 1.3.0 or higher.");
+assert(a2d_required([1, 4, 0]), "Please upgrade A2D library to version 1.4.0 or higher.");
 ```
 
 Although only the `include <A2D.scad>;` part is really necessary, the code has two best practices:

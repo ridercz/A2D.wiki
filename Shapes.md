@@ -94,3 +94,11 @@ Will create a circle with knurled edge.
 ![](KnurledKnob.png)
 
 See [example](https://github.com/ridercz/A2D/blob/master/Samples/KnurledKnob.scad) on how to use this module to build knurled knobs.
+
+### pie <sup>1.4.0</sup>
+
+```scad
+pie(d, a1, a2)
+```
+
+Will create a pie slice of given diameter. The `a1` and `a2` are begin and end angles. Follows right hand rule.

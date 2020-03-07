@@ -28,7 +28,7 @@ These two functions work with regular polygons and can compute radius of circums
 vector_point(alpha, delta)
 ```
 
-Returns point (coordinates) for a given angle (`alpha`) and distance (`delta`). Follows left hand rule.
+Returns point (coordinates) for a given angle (`alpha`) and distance (`delta`). Follows right hand rule.
 
 ## translate_points
 
