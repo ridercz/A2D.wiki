@@ -53,6 +53,8 @@ These are used to generate "hollow" shapes with a walls of given thickness.
 
 If the `thickness` is a positive number, the wall is "added" and the size is taken as inner size of resulting hole. If it's a negative number, then it's "subtracted" from given size which is understood as the outer size of the resulting object.
 
+In hollow shapes, the `radius` argument defines the inner (for positive `thickness`) or outer (for negative one) radius of the corner. The other radius is computed automatically to maintain constant width of wall.
+
 ### h_circle
 
 ```scad
