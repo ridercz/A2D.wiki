@@ -53,8 +53,6 @@ These are used to generate "hollow" shapes with a walls of given thickness.
 
 If the `thickness` is a positive number, the wall is "added" and the size is taken as inner size of resulting hole. If it's a negative number, then it's "subtracted" from given size which is understood as the outer size of the resulting object.
 
-In hollow shapes, the `radius` argument defines the inner (for positive `thickness`) or outer (for negative one) radius of the corner. The other radius is computed automatically to maintain constant width of wall.
-
 ### h_circle
 
 ```scad
@@ -74,6 +72,8 @@ Hollow rectangle ("square" in OpenSCAD terminology) with given `size` and wall `
 ## Both Hollow and Rounded
 
 The `rh_square` and `rh_regpoly` combine properties of the shapes presented above. There are also aliasses with `hr_` prefixes for your convenience.
+
+In hollow rounded shapes, the `radius` argument defines the inner (for positive `thickness`) or outer (for negative one) radius of the corner. The other radius is computed automatically to maintain constant width of wall.
 
 ![](ParametricBoxWithLid.png)
 
