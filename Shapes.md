@@ -42,7 +42,7 @@ Creates a rectangle with given size and corner radius, optionally centered on or
 
 It's rounded-corner equivalent of `square(size, center)`.
 
-The `size` may be specified:
+The `radius` may be specified:
 * as a scalar number, the same for all corners,
 * as a list with two items, for top and bottom radii,
 * as a list with four items, for all corners, starting with left bottom counterclockwise.
