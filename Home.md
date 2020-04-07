@@ -6,7 +6,7 @@ To use the library in your model, copy it alongside the SCAD file and include th
 
 ```scad
 include <A2D.scad>; // https://github.com/ridercz/A2D
-assert(a2d_required([1, 5, 0]), "Please upgrade A2D library to version 1.5.0 or higher.");
+assert(a2d_required([1, 6, 0]), "Please upgrade A2D library to version 1.6.0 or higher.");
 ```
 
 Although only the `include <A2D.scad>;` part is really necessary, the code has two best practices:
@@ -29,3 +29,4 @@ Functions and modules in this library do a decent amount of checking if the argu
 * **[Text Modules](Text-Modules)** for multi-line and rounded text.
 * **[Functions](Functions)** for working with 2D points.
 * **[Grill Masks](Grill-Masks)** for generating vent grills.
+* **[Transformations](Transformations)** for making things round.

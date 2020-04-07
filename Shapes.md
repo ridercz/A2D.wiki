@@ -20,7 +20,9 @@ Creates a perfect five-, six- or eight-pointed star of given outer diameter, cen
 
 ## Rounded Shapes
 
-These are used to generate a shape without sharp vertices, they are replaced with a circles of given radius.
+These are used to generate a shape without sharp vertices, they are replaced with a circles of given radius. 
+
+> You may also use the [`make_round`](Transformations) transformation, but for common shapes the following modules are more effective.
 
 ### r_regpoly
 
