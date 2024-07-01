@@ -62,7 +62,7 @@ Will generate square (rectangular) shapes in a grid.
 * `spacing` is space between the holes.
 * `count` is number of the holes.
 
-All arguments can be either scalar numbers (if the values are the same in `x` and `y` direction) ot two-item lists `[x, y]` if the values are different.
+All arguments can be either scalar numbers (if the values are the same in `x` and `y` direction) or two-item lists `[x, y]` if the values are different.
 
 ## grill_mask_square_auto <sup>1.5.0</sup>
 
