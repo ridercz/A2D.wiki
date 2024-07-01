@@ -76,7 +76,7 @@ This is a variant of `grill_mask_square`, which does not require number of holes
 * `hsize` is minimal size of the square hole.
 * `spacing` is space between the holes.
 
-All arguments can be either scalar numbers (if the values are the same in `x` and `y` direction) ot two-item lists `[x, y]` if the values are different.
+All arguments can be either scalar numbers (if the values are the same in `x` and `y` direction) or two-item lists `[x, y]` if the values are different.
 
 The real size of vent holes is computed from the parameters, with `hsize` argument being the minimal possible size. The resulting size will be usually slightly bigger, to fit the exact needed number of holes while maintaining the `spacing` as specified.
 
