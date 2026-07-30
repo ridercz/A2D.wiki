@@ -1,6 +1,6 @@
 The grill masks create parametric shape of holes which can be subtracted from base plates to form a ventilation grill, either circular or square in shape.
 
-You may use the `grill_mask_*` modules if you want to have precise control about the vent hole sizes - but then you have to compute the overall size yourself. Use the `grill_mask_*_auto` modules if you have the overall size and want teh hole sizes modify to fit.
+You may use the `grill_mask_*` modules if you want to have precise control about the vent hole sizes - but then you have to compute the overall size yourself. Use the `grill_mask_*_auto` modules if you have the overall size and want the hole sizes computed to fit.
 
 ## grill_mask_circle <sup>1.5.0</sup>
 
